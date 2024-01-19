@@ -1,4 +1,10 @@
-- Ga naar menu pagina, en daarna terug naar home page. 
-- Ik wil dat je het marketing team displayed.
+- Je wilt het menu openen en daarna terug gaan naar de homepage.
+Menu sluiten ging prima terug naar homepage werkt niet
+- Je wilt het marketing team bekijken.
+Dit mag iets duidelijker dan alleen het pijltje misschien met text?
 - Ga van onder naar boven op een simpele manier
-- Ik wil meer informatie over de persoon, hoe doe ik dat?
+Dit was duidelijk ook door de animatie
+- Ik wil meer informatie over een bepaald persoon.
+Dit was makelijk te doen!
+
+(Daan heeft de user test gedaan)
