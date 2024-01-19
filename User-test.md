@@ -1,0 +1,4 @@
+- Ga naar menu pagina, en daarna terug naar home page. 
+- Ik wil dat je het marketing team displayed.
+- Ga van onder naar boven op een simpele manier
+- Ik wil meer informatie over de persoon, hoe doe ik dat?
