@@ -12,4 +12,4 @@
 **- Dit was makelijk te doen!**
 
 (Sasha)
-**- Ik kon alles goed vinden. Ik zou wel het sluitknopje van de menupagina iets groter maken, zodat het wat duidelijker is om te zien. Daarnaast zag ik dat ik niet alle teams bij elkaar kon zien in een rijtje. Misschien handig om hier ook een functie voor te maken met een 'view all' bijvoorbeeld. Voor de rest goede functionele site!
+** Ik kon alles goed vinden. Ik zou wel het sluitknopje van de menupagina iets groter maken, zodat het wat duidelijker is om te zien. Daarnaast zag ik dat ik niet alle teams bij elkaar kon zien in een rijtje. Misschien handig om hier ook een functie voor te maken met een 'view all' bijvoorbeeld. Voor de rest goede functionele site! **
