@@ -5,8 +5,10 @@
 - Ik wil meer informatie over een bepaald persoon.
 
 
-(Daan heeft de user test gedaan)
+(Daan)
 **- Menu sluiten ging prima terug naar homepage werkt niet**
 **- Dit mag iets duidelijker dan alleen het pijltje misschien met text?**
 **- Dit was duidelijk ook door de animatie**
 **- Dit was makelijk te doen!**
+
+(Sasha)
